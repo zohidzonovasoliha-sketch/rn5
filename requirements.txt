@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+celery
+redis
+strawberry-graphql[fastapi]
+psycopg2-binary
+asyncpg
+pytest
+httpx

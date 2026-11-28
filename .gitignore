@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+.env.docker
+users.db
+*.7z
